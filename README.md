@@ -1,4 +1,4 @@
-# RifL
+# RifL - Rust init for Linux
 ### The first process for Linux on Rust
 
 RifL is a minimal PID 1 (init) for Linux written in Rust. It uses only `std` and `nix`, which results in extremely low memory consumption (**~500 KB RSS**) and a tiny binary footprint.
