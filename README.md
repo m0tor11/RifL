@@ -10,7 +10,7 @@ This is my very first project in Rust and on GitHub. It is currently under activ
 *   **Ultra-lightweight:** Uses only `std` and `nix` (no `tokio`, no async runtime).
 *   **Low memory footprint:** ~500 KB of RAM in QEMU.
 *   **Unix socket control:** Listens on `/run/init.sock` for commands (shutdown/reboot).
-*   **Process management:** Reads `/etc/init/autorun` to start services, collects zombies, and support restarts.
+*   **Process management:** Reads `/etc/init/autorun` to start services, collects zombies, and supports service restarts.
 
 ## Build
 
